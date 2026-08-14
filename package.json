@@ -1,0 +1,31 @@
+{
+  "name": "vortex",
+  "version": "1.0.0",
+  "description": "Vortex - The Ultimate Discord Bot. One Bot. Everything You Need.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "vortex",
+    "moderation",
+    "tickets",
+    "automod"
+  ],
+  "author": "Vortex",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.3",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
